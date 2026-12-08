@@ -1,0 +1,402 @@
+# ⚖️ NyayaSetu – Smart Law & Justice Management System
+
+### Empowering Citizens Through Digital Justice
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-Backend-239120?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL%20Server-Database-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+</p>
+
+<p align="center">
+  <b>A centralized digital platform designed to simplify legal service management, improve transparency, and make justice-related services more accessible to citizens.</b>
+</p>
+
+---
+
+## 📌 About The Project
+
+**NyayaSetu** is a web-based Smart Law and Justice Management System developed using C#, ASP.NET Core MVC and SQL Server.
+
+The platform aims to bridge the gap between citizens and legal service administration by providing a centralized environment for managing legal applications, public grievances, legal aid requests, document verification and application tracking.
+
+It provides dedicated dashboards for citizens, department officers, legal aid officers and administrators, ensuring efficient management of services and transparent application processing.
+
+> **Our Vision:** Making legal services more accessible, transparent, efficient and citizen-friendly through technology.
+
+*Note: NyayaSetu is an independent academic project prototype and is not an officially affiliated Ministry of Law and Justice platform.*
+
+---
+
+## 🎯 Project Objectives
+
+- Digitize legal service application processes.
+- Provide transparent application tracking.
+- Simplify public grievance management.
+- Improve access to legal aid information.
+- Centralize department and officer management.
+- Securely manage application-related documents.
+- Provide real-time application insights and analytics.
+- Improve communication between citizens and administrators.
+
+---
+
+## ✨ Key Features
+
+### 👤 1. Citizen Portal
+- Secure citizen registration and login.
+- Personalized citizen dashboard.
+- Submit legal service applications.
+- Register complaints and grievances.
+- Request legal assistance.
+- Upload supporting documents.
+- Track application progress.
+- View application history.
+- Receive status notifications.
+
+### 📋 2. Application Management
+- Create and manage applications.
+- Generate unique application tracking IDs.
+- Categorize applications.
+- Assign applications to officers.
+- Update application status.
+- Maintain complete application history.
+- Search and filter applications.
+
+### 🔍 3. Smart Application Tracking
+- Track applications using unique tracking IDs.
+- Visual application progress timeline.
+- View current processing status.
+- Display department information.
+- View citizen-visible remarks.
+- Monitor application updates.
+
+### ⚖️ 4. Legal Aid Management
+- Submit legal aid requests.
+- View eligibility information.
+- Upload supporting documents.
+- Assign legal aid officers.
+- Schedule consultations.
+- Track legal assistance requests.
+
+### 🏢 5. Department Management
+- Manage government department records.
+- Register department officers.
+- Assign officers to departments.
+- Monitor department-wise applications.
+- View departmental performance.
+
+### 📢 6. Complaint & Grievance Management
+- Submit public complaints.
+- Categorize complaints.
+- Assign complaints to officers.
+- Set complaint priorities.
+- Monitor resolution progress.
+- Configure overdue complaint escalation.
+- Maintain complaint history.
+
+### 📁 7. Document Management
+- Secure PDF and image uploads.
+- Document categorization.
+- Document verification.
+- Approval and rejection workflow.
+- Verification remarks.
+- Authorized document access.
+
+### 🔔 8. Notification System
+- Application submission alerts.
+- Status update notifications.
+- Document verification alerts.
+- Complaint resolution updates.
+- Legal aid appointment notifications.
+
+### 📊 9. Admin Analytics Dashboard
+- Total registered citizens.
+- Total applications.
+- Pending and resolved applications.
+- Complaint statistics.
+- Department-wise performance.
+- Monthly application trends.
+- Officer workload monitoring.
+
+---
+
+## 🚀 Advanced Features (Planned Enhancements)
+
+| Feature | Description |
+|---|---|
+| 🤖 AI Legal Assistant | Provides basic legal information using verified sources. |
+| 🌐 Multilingual Support | English, Hindi and Punjabi language options. |
+| 📄 OCR Integration | Extracts text from uploaded documents. |
+| ⚡ Smart Assignment | Recommends officers based on department and workload. |
+| ⏰ Auto Escalation | Flags overdue complaints automatically. |
+| 🎙️ Voice Assistance | Voice-based service search. |
+
+---
+
+## 👥 User Roles
+
+| Role | Access |
+|---|---|
+| Citizen | Applications, grievances, legal aid and tracking |
+| Department Officer | Application review, document verification and complaints |
+| Legal Aid Officer | Legal aid requests and consultation management |
+| Super Admin | Complete system and user management |
+
+---
+
+## 🛠️ Technology Stack
+
+### Backend
+- C#
+- ASP.NET Core MVC
+- Entity Framework Core
+- ASP.NET Core Identity
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5
+- Chart.js
+
+### Database
+- Microsoft SQL Server
+
+### Development Tools
+- Visual Studio 2022
+- SQL Server Management Studio
+- Git
+- GitHub
+
+---
+
+## 🏗️ Project Architecture
+
+```text
+NyayaSetu/
+│
+├── Controllers/
+│   ├── HomeController.cs
+│   ├── AccountController.cs
+│   ├── CitizenController.cs
+│   ├── OfficerController.cs
+│   ├── ApplicationController.cs
+│   ├── ComplaintController.cs
+│   └── AdminController.cs
+│
+├── Models/
+│   ├── Application.cs
+│   ├── Complaint.cs
+│   ├── Department.cs
+│   ├── Officer.cs
+│   ├── Document.cs
+│   └── Notification.cs
+│
+├── Data/
+│   └── ApplicationDbContext.cs
+│
+├── Services/
+│
+├── Interfaces/
+│
+├── ViewModels/
+│
+├── Views/
+│   ├── Home/
+│   ├── Account/
+│   ├── Citizen/
+│   ├── Officer/
+│   ├── LegalAid/
+│   ├── Admin/
+│   └── Shared/
+│
+├── wwwroot/
+│   ├── css/
+│   ├── js/
+│   └── images/
+│
+├── Migrations/
+│
+├── appsettings.json
+├── Program.cs
+└── README.md
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+Follow these steps to run the project locally.
+
+### Prerequisites
+
+Install the following:
+
+- [.NET SDK](https://dotnet.microsoft.com/download)
+- [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/)
+- [SQL Server Developer Edition](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
+- [SQL Server Management Studio](https://learn.microsoft.com/en-us/ssms/install/install)
+- [Git](https://git-scm.com/)
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/NyayaSetu.git
+```
+
+### Step 2: Navigate to the Project Directory
+
+```bash
+cd NyayaSetu
+```
+
+If the `.csproj` file is inside a nested folder, navigate into that folder before running the remaining commands.
+
+### Step 3: Restore Dependencies
+
+```bash
+dotnet restore
+```
+
+### Step 4: Configure Database
+
+Create a SQL Server database named:
+
+```sql
+CREATE DATABASE NyayaSetuDB;
+```
+
+Configure the connection string in `appsettings.json` or use development secrets.
+
+Example for local SQL Server:
+
+```json
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=localhost;Database=NyayaSetuDB;Trusted_Connection=True;TrustServerCertificate=True;"
+  }
+}
+```
+
+Replace `localhost` with your actual SQL Server instance name if necessary.
+
+### Step 5: Apply Database Migrations
+
+```bash
+dotnet ef database update
+```
+
+If EF Core tools are not installed:
+
+```bash
+dotnet tool install --global dotnet-ef
+```
+
+### Step 6: Build the Project
+
+```bash
+dotnet build
+```
+
+### Step 7: Run the Application
+
+```bash
+dotnet run
+```
+
+Open the HTTPS localhost URL displayed in your terminal.
+
+---
+
+## 🔐 Security Features
+
+- ASP.NET Core Identity authentication.
+- Role-based authorization.
+- Secure password hashing.
+- Server-side input validation.
+- CSRF protection.
+- Secure document handling.
+- Protected citizen information.
+- Audit logging.
+- Database access through Entity Framework Core.
+
+---
+
+## 📸 Screenshots
+
+Add screenshots of your actual application here after implementation.
+
+| Page | Screenshot |
+|---|---|
+| Landing Page | Add homepage screenshot |
+| Citizen Dashboard | Add citizen dashboard screenshot |
+| Officer Dashboard | Add officer dashboard screenshot |
+| Admin Dashboard | Add admin dashboard screenshot |
+| Application Tracking | Add tracking screenshot |
+| Legal Aid Portal | Add legal aid screenshot |
+
+Example:
+
+```markdown
+![Homepage](screenshots/homepage.png)
+![Dashboard](screenshots/dashboard.png)
+![Application Tracking](screenshots/tracking.png)
+```
+
+---
+
+## 🔮 Future Scope
+
+- Integration with verified government legal service resources.
+- Secure digital document verification.
+- AI-powered legal information assistance.
+- Advanced analytics and reporting.
+- Multilingual citizen support.
+- Appointment and consultation management.
+- Improved accessibility for differently abled citizens.
+
+---
+
+## 🎓 Project Information
+
+| Details | Description |
+|---|---|
+| Project Name | NyayaSetu |
+| Project Type | Web-Based Management System |
+| Domain | Law and Justice |
+| Backend | C# / ASP.NET Core MVC |
+| Frontend | HTML, CSS, JavaScript, Bootstrap |
+| Database | Microsoft SQL Server |
+| ORM | Entity Framework Core |
+| IDE | Visual Studio 2022 |
+| Purpose | Academic / Capstone Project |
+
+---
+
+## 🤝 Contribution
+
+Contributions, suggestions and improvements are welcome.
+
+1. Fork the repository.
+2. Create a new feature branch.
+3. Commit your changes.
+4. Push your branch.
+5. Open a Pull Request.
+
+---
+
+## 📜 License
+
+This project is developed for educational and academic purposes.
+
+Choose and add an appropriate open-source license before allowing reuse or redistribution.
+
+---
+
+<p align="center">
+  <b>⚖️ NyayaSetu – Bridging Citizens and Justice Through Technology.</b>
+  <br/>
+  <i>Making legal services simpler, smarter and more accessible.</i>
+</p>
