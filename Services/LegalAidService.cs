@@ -133,7 +133,7 @@ namespace NyayaSetu.Services
                 LegalAidRequestId = legalAidRequestId,
                 Subject = subject.Trim(),
                 Purpose = purpose?.Trim(),
-                ScheduledDateTime = scheduledDateTime,
+                ScheduledDateTime = DateTime.SpecifyKind(scheduledDateTime, DateTimeKind.Utc),
                 Mode = mode,
                 MeetingLocationOrLink = locationOrLink,
                 Status = string.IsNullOrEmpty(officerId) ? AppointmentStatus.Requested : AppointmentStatus.Confirmed,

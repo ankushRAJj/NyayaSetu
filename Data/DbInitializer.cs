@@ -1,4 +1,4 @@
-using Microsoft.AspNetCore.Identity;
+ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using NyayaSetu.Models;
 
@@ -65,12 +65,69 @@ namespace NyayaSetu.Data
             var doj = await context.Departments.FirstAsync(d => d.Code == "DOJ");
 
             // 3. Seed Users
-            var admin = await EnsureUserAsync(userManager, "admin@nyayasetu.local", "Admin@123", "Aarav Mehta", AppRoles.SuperAdmin, "New Delhi", "Delhi");
-            var officerDla = await EnsureUserAsync(userManager, "officer@nyayasetu.local", "Officer@123", "Priya Nair", AppRoles.DepartmentOfficer, "New Delhi", "Delhi");
-            var officerDoj = await EnsureUserAsync(userManager, "officer.doj@nyayasetu.local", "Officer@123", "Gurpreet Kaur", AppRoles.DepartmentOfficer, "Ludhiana", "Punjab");
-            var legalAidOfficer = await EnsureUserAsync(userManager, "legalaid@nyayasetu.local", "LegalAid@123", "Adv. Vikramaditya Rao", AppRoles.LegalAidOfficer, "Chandigarh", "Punjab");
-            var citizen = await EnsureUserAsync(userManager, "citizen@nyayasetu.local", "Citizen@123", "Rohan Verma", AppRoles.Citizen, "Ludhiana", "Punjab");
+            string SeedPassword(string key, string localPassword)
+            {
+                if (context.Database.IsNpgsql())
+                {
+                    var password = Environment.GetEnvironmentVariable(
+                        $"SEED_{key}_PASSWORD");
 
+                    if (string.IsNullOrWhiteSpace(password))
+                    {
+                        throw new InvalidOperationException(
+                            $"Missing SEED_{key}_PASSWORD");
+                    }
+
+                    return password;
+                }
+
+                return localPassword;
+            }
+
+            var admin = await EnsureUserAsync(
+                userManager,
+                "admin@nyayasetu.local",
+                SeedPassword("ADMIN", "Admin@123"),
+                "Aarav Mehta",
+                AppRoles.SuperAdmin,
+                "New Delhi",
+                "Delhi");
+
+            var officerDla = await EnsureUserAsync(
+                userManager,
+                "officer@nyayasetu.local",
+                SeedPassword("OFFICER", "Officer@123"),
+                "Priya Nair",
+                AppRoles.DepartmentOfficer,
+                "New Delhi",
+                "Delhi");
+
+            var officerDoj = await EnsureUserAsync(
+                userManager,
+                "officer.doj@nyayasetu.local",
+                SeedPassword("DOJ", "Officer@123"),
+                "Gurpreet Kaur",
+                AppRoles.DepartmentOfficer,
+                "Ludhiana",
+                "Punjab");
+
+            var legalAidOfficer = await EnsureUserAsync(
+                userManager,
+                "legalaid@nyayasetu.local",
+                SeedPassword("LEGAL_AID", "LegalAid@123"),
+                "Adv. Vikramaditya Rao",
+                AppRoles.LegalAidOfficer,
+                "Chandigarh",
+                "Punjab");
+
+            var citizen = await EnsureUserAsync(
+                userManager,
+                "citizen@nyayasetu.local",
+                SeedPassword("CITIZEN", "Citizen@123"),
+                "Rohan Verma",
+                AppRoles.Citizen,
+                "Ludhiana",
+                "Punjab");
             // 4. Seed Officer Profiles
             if (!await context.OfficerProfiles.AnyAsync())
             {
